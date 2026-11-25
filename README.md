@@ -17,7 +17,7 @@ I build responsive, accessible, and production-ready web applications — from p
 
 <br/>
 
-📄 [Resume](https://drive.google.com/file/d/1bqUJ8yoWtSDTLNetRlG16OwcpnVVRY0N/view?usp=sharing) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 [Portfolio](https://ahmedragab-div.vercel.app) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 [Old Portfolio](https://ahmedragab-portfoliov1.vercel.app)
+📄 [Resume](https://drive.google.com/file/d/1bqUJ8yoWtSDTLNetRlG16OwcpnVVRY0N/view?usp=sharing) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 [Portfolio](https://www.ahmedragab.me) &nbsp;&nbsp;|&nbsp;&nbsp; 🌐 [Old Portfolio](https://ahmedragab-portfoliov1.vercel.app)
 
 ---
 
