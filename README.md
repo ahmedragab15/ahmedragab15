@@ -5,7 +5,7 @@
 
 <img align="right" src="https://raw.githubusercontent.com/mohamedelkashef15/mohamedelkashef15/main/github-profile.png" width="22%"/>
 
-I build responsive, accessible, and production-ready web applications — from pixel-perfect landing pages to scalable SaaS platforms, dashboards, and e-commerce experiences.
+I build responsive, accessible, and production-ready web applications - from pixel-perfect landing pages to scalable SaaS platforms, dashboards, and e-commerce experiences.
 
 - 30+ projects delivered as a freelancer for clients across different industries
 - Specialized in React, Next.js, TypeScript, and Tailwind CSS
